@@ -13,7 +13,7 @@ I'm a 15-year-old developer from Bakersfield, California. I build clean web apps
 
 [![Now Playing](https://air.codelazy.org/badge.svg?token=1cdac553b6cf97a91ba68a191b10e68ef4d4adfb)](https://github.com/kashcotton/AirScrobble)
 
-*Powered by [AirScrobble](https://github.com/kashcotton/AirScrobble).*
+*Powered by [Nowheard](https://github.com/kashcotton/Nowheard).*
 
 ---
 
@@ -47,7 +47,7 @@ BridgeAAC has been featured in local and international media:
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **AirScrobble** | Self-hosted Docker bridge that syncs Last.fm scrobbles (from Tidal, Deezer, YouTube Music, Plex, etc.) to a headless Spotify Web Player, with support for Discord Rich Presence, Airbuds, and live Now Playing badges. | [GitHub](https://github.com/kashcotton/AirScrobble) |
+| **Nowheard** | Self-hosted Docker bridge that syncs Last.fm scrobbles (from Tidal, Deezer, YouTube Music, Plex, etc.) to a headless Spotify Web Player, with support for Discord Rich Presence, Airbuds, and live Now Playing badges. | [GitHub](https://github.com/kashcotton/Nowheard) |
 | **wttr.fck** | A free, open-source weather app powered by Open-Meteo that tells you the forecast while swearing at you. | [GitHub](https://github.com/kashcotton/wttr.fck) |
 | **Loka** | Open-source, Roku-inspired media launcher. | [Codeberg](https://codeberg.org/Loka) |
 
